@@ -1,0 +1,14 @@
+{
+  "_comment": "Ejemplo de JSON CRUDO ficticio para probar parseRaw() del adaptador. NO son cifras reales. Ajusta las claves al formato oficial cuando se conozca.",
+  "escrutinio": false,
+  "mesasInformadas": 67800,
+  "mesasTotal": 113000,
+  "participacion": 54.2,
+  "candidatos": [
+    { "id": "cepeda", "nombre": "Iván Cepeda", "partido": "Pacto Histórico", "votos": 4250000, "porcentaje": 33.4 },
+    { "id": "delaespriella", "nombre": "Abelardo de la Espriella", "partido": "Defensores de la Patria", "votos": 2790000, "porcentaje": 21.9 },
+    { "id": "valencia", "nombre": "Paloma Valencia", "partido": "Centro Democrático", "votos": 1850000, "porcentaje": 14.5 },
+    { "id": "fajardo", "nombre": "Sergio Fajardo", "partido": "Dignidad & Compromiso", "votos": 1150000, "porcentaje": 9.0 },
+    { "id": "lopez", "nombre": "Claudia López", "partido": "Imparables", "votos": 955000, "porcentaje": 7.5 }
+  ]
+}
